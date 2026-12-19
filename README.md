@@ -63,7 +63,6 @@ pip install numpy pandas matplotlib tensorflow tensorflow-hub
 Wine-Reviews/
 │
 ├── Learning.ipynb
-├── wine-reviews.csv
 └── README.md
 ```
 
