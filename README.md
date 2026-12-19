@@ -18,6 +18,9 @@ This project uses a wine reviews dataset to examine wine ratings, prices, variet
 
 - **Python 3:** Programming language used to write the code.
 - **Jupyter Notebook / Google Colab:** Environments for writing and running Python code.
+- **Data Set Download:** https://drive.google.com/file/d/1fakbbdmqXLY8cyQdbd2kbHDQaN_XzCQb/view?usp=drive_link.
+- **DataFrame** = Table of data.
+- **Set** = Collection of unique values.
 - **NumPy:** Used for numerical calculations.
 - **Pandas:** Used for loading, organising, and analysing data.
 - **Matplotlib:** Used for creating graphs and visualizing data.
